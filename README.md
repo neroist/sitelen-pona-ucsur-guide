@@ -51,7 +51,7 @@ Note that this method may not work for Windows in an East Asian language.
 [This reddit post](https://www.reddit.com/r/tokipona/comments/10bwbur/guide_on_viewing_and_rendering_sitelen_pona_on/) by jan Elijo (`u/QuantumAgain`) is a wonderful guide on how to get UCSUR on Android. Regarding viewing sitelen pona, here are the listed steps:
 
 
-> :warning: **note**: this changes the system font to something else, if you want to only view sitelen pona on Discord please use Aliucord (see the section below)
+> :warning: **note**: this changes the system font to something else, if you want to only view sitelen pona on Discord please use Aliucord or Morphe (see the section below)
 
 <details>
 <summary>
@@ -189,6 +189,32 @@ Use the Aliucord Discord client and set a custom font. *(This method causes smal
     This is nasin-nanpa, which is the font that'll allow you to view sitelen pona
 
 6. Click off the popup, then press the save button in the bottom right. When it prompts you to restart, restart.
+
+7. pini a! sitelen pona la o lukin pona
+
+</details>
+
+Use a Morphe patch for Discord. This method lets you use a newer version of Discord than Aliucord. The setup instructions are below:
+
+<details>
+<summary>
+  <b>List format for instructions (Discord Morphe)</b>
+</summary>
+
+1. Install Morphe Manager from its [website](https://morphe.software/)
+
+2. In Morphe Manager click on More Apps, then select Discord and select the FyfixCOM Fifix patchset
+
+3. Follow the instructions in the Morphe App
+	* If you feel it adds too many feature you can disable them during patching or when using Discord
+  
+4. Download nasin-nanpa [here](https://github.com/ETBCOR/nasin-nanpa/releases/download/n4.0.1/nasin-nanpa-4.0.1-UCSUR.otf) or download another sitelen pona font of your choice
+
+4. Go into setting and click on the features tab, from there, look for "Use your phone's font" under appearance or use the search bar.
+
+5. Click on the arrow, then select "Import a font"
+
+6. Find the font file you previously downloaded, select it, and reopen.
 
 7. pini a! sitelen pona la o lukin pona
 
